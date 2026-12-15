@@ -6,6 +6,8 @@
 
 ## Технологии
 
+<img src="https://skillicons.dev/icons?i=python,fastapi,vscode,docker,git,github,postgresql,sqlite" alt="Python, FastAPI, VS Code, Docker, Git, GitHub, PostgreSQL, SQLite" />
+
 **Приложения и данные:** Python, FastAPI, aiogram, PostgreSQL, SQLite.
 
 **AI и документы:** LLM API, Qdrant, Pinecone, LangChain, LangGraph, Haystack, Docling.
